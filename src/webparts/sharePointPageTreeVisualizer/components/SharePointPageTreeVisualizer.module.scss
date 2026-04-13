@@ -1,0 +1,53 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.sharePointPageTreeVisualizer {
+  overflow: hidden;
+  padding: 1.5em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  background-color: "[theme:bodyBackground, default: #ffffff]";
+  background-color: var(--bodyBackground);
+  font-family: $ms-font-family-fallbacks;
+  min-height: 300px;
+
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+
+  &.dark {
+    color: "[theme:bodyText, default: #ffffff]";
+    color: var(--bodyText);
+  }
+}
+
+.header {
+  margin-bottom: 1.5em;
+  border-bottom: 1px solid "[theme:bodyDivider, default: #e0e0e0]";
+  padding-bottom: 1em;
+
+  h2 {
+    margin: 0 0 0.5em 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: "[theme:bodyText, default: #323130]";
+    color: var(--bodyText);
+  }
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: "[theme:bodySubtext, default: #605e5c]";
+  color: var(--bodySubtext);
+  font-style: italic;
+
+  strong {
+    font-weight: 600;
+  }
+}
+
+.content {
+  margin-top: 1em;
+}
+
+// This file has limited styles; see PageTree.module.scss and TreeNode.module.scss for tree-specific styling

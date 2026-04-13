@@ -1,0 +1,131 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.nodeContainer {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+.nodeRow {
+  display: flex;
+  align-items: center;
+  padding: 4px 4px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+  cursor: default;
+
+  &:hover {
+    background-color: "[theme:neutralLight, default: #f3f2f1]";
+    background-color: var(--neutralLight);
+  }
+}
+
+.expandButton {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 4px;
+  margin: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: "[theme:actionLink, default: #0078d4]";
+  color: var(--actionLink);
+  transition: transform 0.2s ease;
+
+  &:hover {
+    background-color: "[theme:neutralLighter, default: #f3f2f1]";
+    background-color: var(--neutralLighter);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  // Fluent UI icon styling
+  :global(.ms-Icon) {
+    font-size: 16px;
+  }
+}
+
+.spacer {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.pageTitle {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 4px 8px;
+  margin: 0;
+  text-align: left;
+  font-size: 14px;
+  color: "[theme:actionLink, default: #0078d4]";
+  color: var(--actionLink);
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.15s ease;
+  font-weight: 500;
+
+  &:hover {
+    text-decoration: underline;
+    color: "[theme:actionLinkHovered, default: #005a9e]";
+    color: var(--actionLinkHovered);
+    background-color: "[theme:neutralLighter, default: #f3f2f1]";
+    background-color: var(--neutralLighter);
+  }
+
+  &:focus {
+    outline: 2px solid "[theme:focusBorder, default: #0078d4]";
+    outline: 2px solid var(--focusBorder);
+    outline-offset: 2px;
+  }
+
+  &:active {
+    color: "[theme:actionLinkPressed, default: #004578]";
+    color: var(--actionLinkPressed);
+  }
+}
+
+.childrenContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 4px 0 0 0;
+  padding: 0;
+  border-left: 1px solid "[theme:bodyDivider, default: #e0e0e0]";
+  border-left-color: var(--bodyDivider);
+  margin-left: 20px;
+  padding-left: 0;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  color: "[theme:bodySubtext, default: #605e5c]";
+  color: var(--bodySubtext);
+  font-size: 13px;
+
+  :global(.ms-Spinner-label) {
+    margin: 0;
+  }
+}
+
+.error {
+  color: #d13438;
+  background-color: #fdecea;
+  border-left: 4px solid #d13438;
+  padding: 8px 12px;
+  margin: 4px 0;
+  border-radius: 2px;
+  font-size: 13px;
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "share-point-page-tree-visualizer-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/sharePointPageTreeVisualizer/SharePointPageTreeVisualizerWebPart.js",
+          "manifest": "./src/webparts/sharePointPageTreeVisualizer/SharePointPageTreeVisualizerWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SharePointPageTreeVisualizerWebPartStrings": "lib/webparts/sharePointPageTreeVisualizer/loc/{locale}.js"
+  }
+}
